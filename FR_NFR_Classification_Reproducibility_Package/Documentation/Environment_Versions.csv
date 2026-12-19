@@ -1,0 +1,16 @@
+Setting,Version
+Python,3.13.18
+Platform,Linux-6.6.159+-x86_64-with-glibc2.39
+pandas,2.2.3
+NumPy,2.4.6
+SciPy,1.16.3
+scikit-learn,1.6.1
+sentence-transformers,5.7.0
+transformers,5.24.1
+PyTorch,2.14.1+cpu
+openpyxl,3.1.5
+CUDA available,False
+MiniLM model,sentence-transformers/all-MiniLM-L6-v2
+MiniLM revision,1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+MiniLM max sequence length,256
+MiniLM embedding dimension,384

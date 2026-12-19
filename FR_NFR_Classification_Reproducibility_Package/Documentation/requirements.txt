@@ -1,0 +1,10 @@
+# Pinned package versions recorded for the 12-seed experiment.
+# PyTorch was installed from the CPU wheel index by the notebook.
+torch==2.14.1
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+sentence-transformers==5.7.0
+transformers==5.24.1
+openpyxl==3.1.5
